@@ -27,16 +27,60 @@ This repository contains the implementation of ES-LiR (Exhaustive Search with Li
 ## Requirements / 必要環境
 
 ### Python (for ES-LiR.ipynb)
-- Python 3.x
+- Python 3.11+
 - numpy
 - pandas
 - matplotlib
 - scikit-learn
 - statsmodels
 - tqdm
+- openpyxl (for Excel file support / Excelファイルサポート用)
 
 ### MATLAB (for visualization)
 - MATLAB R2018a or later / MATLAB R2018a以降
+
+## Environment Setup / 環境構築
+
+### Using Conda (Recommended) / Condaを使用（推奨）
+
+1. Create the conda environment from the provided file:
+   
+   提供されたファイルからconda環境を作成します：
+   ```bash
+   conda env create -f environment.yml
+   ```
+
+2. Activate the environment:
+   
+   環境をアクティベートします：
+   ```bash
+   conda activate eslir
+   ```
+
+3. Launch Jupyter Notebook:
+   
+   Jupyter Notebookを起動します：
+   ```bash
+   jupyter notebook
+   ```
+
+### Updating the Environment / 環境の更新
+
+If you need to update the environment after changes to `environment.yml`:
+
+`environment.yml`の変更後に環境を更新する必要がある場合：
+```bash
+conda env update -f environment.yml
+```
+
+### Manual Installation / 手動インストール
+
+If you prefer not to use the conda environment file:
+
+conda環境ファイルを使用しない場合：
+```bash
+pip install numpy pandas matplotlib scikit-learn statsmodels tqdm openpyxl jupyter
+```
 
 ## Usage / 使用方法
 
