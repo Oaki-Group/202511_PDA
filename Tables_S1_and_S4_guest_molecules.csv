@@ -1,0 +1,84 @@
+S005,Methylamine,CN
+S006,Ethylamine,CCN
+S007,Propylamine,CCCN
+S008,Butylamine,CCCCN
+S009,Amylamine,CCCCCN
+S010,Hexylamine,CCCCCCN
+S011,Heptylamine,CCCCCCCN
+S012,n-Octylamine,CCCCCCCCN
+S013,Nonylamine,CCCCCCCCCN
+S014,1-Aminodecane,CCCCCCCCCCN
+S015,1-Aminoundecane,CCCCCCCCCCCN
+S016,Dodecylamine,CCCCCCCCCCCCN
+S017,1-Aminotridecane,CCCCCCCCCCCCCN
+S018,Tetradecylamine,CCCCCCCCCCCCCCN
+S019,1-Aminopentadecane,CCCCCCCCCCCCCCCN
+S020,Stearylamine,CCCCCCCCCCCCCCCCCCN
+S021,"1,4-Diaminobutane",NCCCCN
+S022,"1,6-Diaminohexane",NCCCCCCN
+S023,"1,8-Diaminooctane",NCCCCCCCCN
+S024,"1,12-Diaminododecane",NCCCCCCCCCCCCN
+S025,Dibutylamine,CCCCNCCCC
+S026,Dihexylamine,CCCCCCNCCCCCC
+S027,Di-n-octylamine,CCCCCCCCNCCCCCCCC
+S028,Didecylamine,CCCCCCCCCCNCCCCCCCCCC
+S029,Didodecylamine,CCCCCCCCCCCCNCCCCCCCCCCCC
+S033,Imidazole,c1c[nH]cn1
+S035,1-(3-Aminopropyl) imidazole,NCCCn1ccnc1
+S041,L-(+)-Lysine,NCCCCC(N)C(=O)O
+S047,"Polyethylenimine, branched",CCNCCN(CC)CCN(CCN)CCNCC
+S048,"Polyethylenimine, linear ",CCCNCCNCCNCCNCCNCC
+S049,Poly(allylamine),CCC(CN)CC(CN)CC(CN)CC(CN)CC(CC)CN
+S054,(S)- (+)-2-Amino-1-propanol,CC(N)CO
+S056,(R)- (-)-2-Amino-1-propanol,CC(N)CO
+S058,"(S)-3-Amino-1,2-propanediol",NCC(O)CO
+S060,"(R)-3-Amino-1,2-propanediol",NCC(O)CO
+S066,3-Aminopropyltrimethoxysilane,CO[Si](CCCN)(OC)OC
+S067,3-Aminopropyldiethoxymethylsilane,CCO[Si](C)(CCCN)OCC
+S069,Benzylamine,NCc1ccccc1
+S070,2-Phenylethylamine,NCCc1ccccc1
+S071,3-Phenylpropylamine,NCCCc1ccccc1
+S073,p-Xylylenediamine,NCc1ccc(CN)cc1
+S074,m-Xylylenediamine,NCc1cccc(CN)c1
+S075,Benzhydrylamine,NC(c1ccccc1)c1ccccc1
+S077,Tyramine,NCCc1ccc(O)cc1
+S078,Tryptamine,NCCc1c[nH]c2ccccc12
+S083,1- (4-Cyanophenyl)guanidine,N#Cc1ccc(NC(=[NH+])N)cc1
+S085,1- (tert-Butoxycarbonyl)guanidine,CC(C)(C)OC(=O)NC(=[NH+])N
+S088,3-Butoxypropylamine,CCCCOCCCN
+S105 ,4-Methoxybenzylamine,COc1ccc(CN)cc1
+S106 ,2-Methoxybenzylamine,COc1ccccc1CN
+S107,3-Methoxybenzylamine,COc1cccc(CN)c1
+S108,1-Naphthylmethylamine,NCc1cccc2ccccc12
+S110,2-(2-Aminoethyl)thiophene,NCCc1cccs1
+S111,4-Fluorobenzylamine,NCc1ccc(F)cc1
+S112,Diethylenetriamine,NCCNCCN
+S119,2-Heptylamine,CCCCCC(C)N
+S121,2-Methylbutylamine,CCC(C)CN
+S128,"4,4'-Bipyridyl",c1cc(-c2ccncc2)ccn1
+S131,"3,3'-Bipyridyl ",c1cncc(-c2cccnc2)c1
+S140,Subericacid,O=C(O)CCCCCCC(=O)O
+S142,"1,4-Phenylenediacetycacid",O=C(O)Cc1ccc(CC(=O)O)cc1
+S145,Cyclohexylamine,NC1CCCCC1
+S146,Cyclooctylamine,NC1CCCCCCC1
+S147,Hexamethyleneimine,C1CCCNCC1
+S150,"cis-1,3-Cyclohexanediamine",NC1CCCC(N)C1
+S152,"4,4'-Methylenebis(cyclohexylamine) (mixture of isomers)",NC1CCC(CC2CCC(N)CC2)CC1
+S153,Cyclopropylamine,NC1CC1
+S154,Aminocyclobutane,NC1CCC1
+S155,Cyclohexanemethylamine,NCC1CCCCC1
+S156,2-Cyclohexylethylamine,NCCC1CCCCC1
+S157,"cis-1,4-Cyclohexanediamine",NC1CCC(N)CC1
+S158,"trans-1,4-Cyclohexanediamine",NC1CCC(N)CC1
+S159,"cis-1,4-Bis (aminomethyl)cyclohexane",NCC1CCC(CN)CC1
+S160,"trans-1,4-Bis (aminomethyl)cyclohexane",NCC1CCC(CN)CC1
+S161,N- (2-Aminoethyl)glycine,NCCNCC(=O)O
+S901,4-(Aminomethyl)phenol,NCc1ccc(O)cc1
+S902,4-Methylbenzylamine,Cc1ccc(CN)cc1
+S903,"cis-1,2-Cyclohexanediamine",NC1CCCCC1N
+S904,"trans-1,3-cyclohexanediamine",NC1CCCC(N)C1
+S905,"1,5-Diaminopentane",NCCCCCN
+S906,"1,7-diaminoheptane",NCCCCCCCN
+S907,4-Aminobenzylamine,NCc1ccc(N)cc1
+S908,2-Ethylhexylamine,CCCCC(CC)CN
+S909,2-(Methylthio)ethylamine,CSCCN
