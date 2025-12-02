@@ -1,0 +1,51 @@
+# ES-LiR Conda Environment / ES-LiR Conda環境
+# 
+# This environment contains all dependencies required to run ES-LiR analysis
+# この環境にはES-LiR解析に必要なすべての依存関係が含まれています
+#
+# Usage / 使用方法:
+#   conda env create -f environment.yml
+#   conda activate eslir
+#
+# To update the environment / 環境を更新する場合:
+#   conda env update -f environment.yml
+
+name: eslir
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Python version / Pythonバージョン
+  - python=3.11
+  
+  # Core scientific packages / 基本的な科学計算パッケージ
+  - numpy>=1.24
+  - pandas>=2.0
+  - matplotlib>=3.7
+  
+  # Machine learning packages / 機械学習パッケージ
+  - scikit-learn>=1.3
+  
+  # Statistical modeling / 統計モデリング
+  - statsmodels>=0.14
+  
+  # Progress bar / プログレスバー
+  - tqdm>=4.65
+  
+  # Jupyter environment / Jupyter環境
+  - jupyter>=1.0
+  - notebook>=7.0
+  - ipywidgets>=8.0
+  
+  # Excel file support / Excelファイルサポート
+  - openpyxl>=3.1
+  - xlrd>=2.0
+  
+  # Optional: Additional useful packages / オプション: 追加の便利なパッケージ
+  - seaborn>=0.12
+  
+  # Pip packages (if needed) / Pipパッケージ（必要な場合）
+  - pip
+  - pip:
+    # Add any pip-only packages here / pip専用パッケージをここに追加
+    - japanize-matplotlib  # For Japanese text in plots / プロット内の日本語テキスト用
